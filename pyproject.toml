@@ -1,0 +1,13 @@
+[project]
+name = "smart-telegram-bot"
+version = "1.0.0"
+description = "Універсальний асинхронний Telegram-бот для щоденних задач (aiogram 3 + aiosqlite + aiohttp)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
+testpaths = ["tests"]

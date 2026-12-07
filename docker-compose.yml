@@ -1,0 +1,9 @@
+services:
+  smart-telegram-bot:
+    build: .
+    container_name: smart-telegram-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
